@@ -1,39 +1,58 @@
-# JMeter+Shell+Jenkins+钉钉的全链路实践
+# 自动化压测体系解决方案
 
-#### 介绍
-{**以下是 Gitee 平台说明，您可以替换此简介**
-Gitee 是 OSCHINA 推出的基于 Git 的代码托管平台（同时支持 SVN）。专为开发者提供稳定、高效、安全的云端软件开发协作平台
-无论是个人、团队、或是企业，都能够用 Gitee 实现代码托管、项目管理、协作开发。企业项目请看 [https://gitee.com/enterprises](https://gitee.com/enterprises)}
+## 项目简介
 
-#### 软件架构
-软件架构说明
+本项目提供了一套完整的自动化压测体系解决方案，旨在简化性能测试流程，提高测试效率和准确性。该解决方案包含完整的架构设计、标准化流程、监控分析和报告生成机制。
 
+## 主要功能
 
-#### 安装教程
+- **自动化压测执行**：通过脚本自动执行压测任务，支持多种压测工具
+- **性能报告生成**：自动收集和分析压测数据，生成可视化报告
+- **测试流程标准化**：提供统一的压测流程和标准，确保测试质量
+- **监控与告警**：实时监控系统性能指标，及时发现问题并告警
+- **多环境支持**：支持在不同环境中进行测试和验证
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+## 目录结构
 
-#### 使用说明
+```
+Test_AutoJmx/
+├── # 自动化压测体系解决方案.pdf  # 详细设计文档
+├── 自动化压测体系解决方案.md        # 文档Markdown版本
+├── TestAuto/                     # 自动化脚本目录
+│   ├── performance_report.sh     # 性能报告生成脚本
+│   └── test_Auto_command.sh      # 自动化测试命令脚本
+└── README.md                     # 项目说明文档
+```
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+## 技术栈
 
-#### 参与贡献
+- **压测工具**：JMeter、Gatling
+- **监控工具**：Prometheus、Grafana
+- **数据存储**：InfluxDB、Elasticsearch
+- **报告生成**：Python、Shell脚本
 
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
+## 使用方法
 
+1. 查看详细设计文档了解整体架构
+2. 根据测试需求配置相关参数
+3. 执行自动化脚本进行压测
+4. 查看生成的性能报告并分析结果
 
-#### 特技
+## 相关文档
 
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+- [自动化压测体系解决方案](自动化压测体系解决方案.md) - 详细的解决方案文档
+- [原始PDF文档](#%20自动化压测体系解决方案.pdf) - 完整的设计文档
+
+## 注意事项
+
+- 确保测试环境配置正确
+- 执行脚本前请先查看脚本中的参数说明
+- 大型压测任务建议在非生产环境中进行
+- 根据系统规模调整压测参数，避免资源耗尽
+
+## 后续优化方向
+
+- 增加AI辅助分析功能
+- 完善告警机制
+- 扩展多环境支持
+- 优化测试资源利用率
