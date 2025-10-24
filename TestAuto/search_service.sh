@@ -44,7 +44,7 @@ for svc_name in ${svc_list[@]};do
     # 返回结果中，注册的服务是否包含非法网段172.172.
     echo "$result" | grep -E '172.172.'
     if [ $? -eq 0 ];then
-        echo "ERR: 非法网段服务注册到nacos中, 详情登录查看: http://nacos.test.sharexm.cn/nacos"
+        echo "ERR: 非法网段服务注册到nacos中, 详情登录查看: http://nacos.test.xxxx.cn/nacos"
         exit 1
     fi
 
